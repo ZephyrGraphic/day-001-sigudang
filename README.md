@@ -9,6 +9,20 @@ gudang, setiap pergerakan stok (masuk, keluar, transfer, penyesuaian)
 tercatat dan teraudit, stok tidak pernah bisa negatif, dan manajemen
 mendapat dashboard KPI serta peringatan stok menipis.
 
+## Screenshot
+
+**Halaman login**
+
+![Halaman login](docs/screenshots/login.png)
+
+**Dashboard KPI, stok menipis, dan pergerakan terakhir**
+
+![Dashboard KPI, stok menipis, dan pergerakan terakhir](docs/screenshots/dashboard.png)
+
+**Daftar produk dengan stok per produk**
+
+![Daftar produk dengan stok per produk](docs/screenshots/produk.png)
+
 ## Cara Menjalankan
 
 Tanpa instal apa pun — cukup Python 3.12:
